@@ -32,15 +32,11 @@ Use the documentation to understand setup steps, configuration, capabilities, se
 
 <a href="https://sandriiy.github.io/salesforce-google-client/" target="_blank" rel="noopener noreferrer"><strong>Open Documentation</strong></a>
 
-<br />
-
 ### Changelog
 
 Use the changelog to review what changed between releases, including new features, fixes, configuration changes, and upgrade notes.
 
 <a href="https://github.com/sandriiy/salesforce-google-client/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer"><strong>View Changelog</strong></a>
-
-<br />
 
 ### Contributing
 
@@ -74,8 +70,6 @@ Please create an issue when you want to:
   </a>
 </p>
 
-<br />
-
 ### Enterprise support
 
 For production use, the project can be backed by an enterprise support plan.
@@ -96,15 +90,5 @@ For enterprise support, contact **opensupport@cloudrylabs.com**.
 ## <span id="collaboration">Collaboration</span>
 
 If you are interested in contributing, discussing implementation ideas, improving documentation, or exploring collaboration around Salesforce and Google Workspace integrations, feel free to reach out at **ansukhetskyi@cloudrylabs.com**
-
-<br />
-
-## <span id="quick-links">Quick Links</span>
-
-- Documentation: <a href="https://sandriiy.github.io/salesforce-google-client/" target="_blank" rel="noopener noreferrer">https://sandriiy.github.io/salesforce-google-client/</a>
-- Changelog: <a href="https://github.com/sandriiy/salesforce-google-client/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">https://github.com/sandriiy/salesforce-google-client/blob/main/CHANGELOG.md</a>
-- Contribution Guide: <a href="https://github.com/sandriiy/salesforce-google-client/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">https://github.com/sandriiy/salesforce-google-client/blob/main/CONTRIBUTING.md</a>
-- Bug Report: <a href="https://github.com/sandriiy/salesforce-google-client/issues/new?labels=bug&template=bug_report.md" target="_blank" rel="noopener noreferrer">Create a GitHub issue</a>
-- Feature Request: <a href="https://github.com/sandriiy/salesforce-google-client/issues/new?labels=enhancement&template=feature_request.md" target="_blank" rel="noopener noreferrer">Request a feature</a>
 
 <br />
