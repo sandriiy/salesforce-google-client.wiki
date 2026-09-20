@@ -70,25 +70,10 @@ Please create an issue when you want to:
   </a>
 </p>
 
-### Enterprise support
-
-For production use, the project can be backed by an enterprise support plan.
-
-Enterprise support may include:
-
-- Hands-on setup and configuration
-- Google Cloud and Salesforce security guidance
-- Troubleshooting and issue investigation
-- Upgrade-safe extensions
-- Prioritized feature development
-- Review of implementation approach for your org
-
-For enterprise support, contact **opensupport@cloudrylabs.com**.
-
 <br />
 
 ## <span id="collaboration">Collaboration</span>
 
-If you are interested in contributing, discussing implementation ideas, improving documentation, or exploring collaboration around Salesforce and Google Workspace integrations, feel free to reach out at **ansukhetskyi@cloudrylabs.com**
+If you are interested in contributing, discussing implementation ideas, improving documentation, or exploring collaboration around Salesforce and Google Workspace integrations, feel free to reach out at **ansukh@astertrail.com**
 
 <br />
